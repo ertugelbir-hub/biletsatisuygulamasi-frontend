@@ -168,7 +168,7 @@ const formatDateTime = (dateStr) => {
       setShowSuccessModal(true);setPurchasedTicket(res.data);
       setShowSuccessModal(true);
 
-      // Seçili koltukları, kuponu ve SeatMap sayacını sıfırla
+      // Sıfırlama
       setSelectedSeatIds([]);
       setSelectedSeatLabels([]);
       setDiscountApplied(false);
